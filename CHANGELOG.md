@@ -1,3 +1,10 @@
+## [1.1.50](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-mpp/compare/v1.1.49...v1.1.50) (2026-12-04)
+
+### :repeat: Chores
+
+* **deps:** update composer packages ([5fb7308](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-mpp/commit/5fb73082008be69424bf16c8ad8e806661051014))
+* **deps:** allow PHPUnit 13 beside 11.5 ([9eff658](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-mpp/commit/9eff6581348845d65cd1f282edd4d8f176a5e11c))
+
 ## [1.1.49](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-mpp/compare/v1.1.48...v1.1.49) (2026-11-20)
 
 ### :repeat: Chores
