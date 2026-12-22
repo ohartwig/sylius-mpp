@@ -1,3 +1,13 @@
+## [1.1.55](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-mpp/compare/v1.1.54...v1.1.55) (2026-12-22)
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([cb507ab](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-mpp/commit/cb507abdc2a69fc5295666403aaae60f1e95ef1e))
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan-doctrine to ^2.1.10 ([a6374fc](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-mpp/commit/a6374fc3188855c1b2d28676054e7f4b5195fbc6))
+
 ## [1.1.54](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-mpp/compare/v1.1.53...v1.1.54) (2026-12-11)
 
 ### :repeat: Chores
